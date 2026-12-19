@@ -58,6 +58,13 @@
             <trans-unit id="tabsDes">
                  <source>shows content in tabs.</source>
             </trans-unit>   
+            <trans-unit id="videocontainer">
+                 <source>Backendvideo container</source>
+            </trans-unit>
+            <trans-unit id="videocontainerDes">
+                 <source>An object which can contain a backendvideo.</source>
+            </trans-unit>   
+
 
             <trans-unit id="sildertitle">
                  <source>Contentslider</source>
