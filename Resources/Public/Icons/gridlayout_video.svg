@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 198.4 198.4">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 4px;
+      }
+
+      .st2, .st1 {
+        fill: #fff;
+      }
+
+      .st3 {
+        fill: #303b80;
+      }
+    </style>
+  </defs>
+  <rect class="st3" y="0" width="198.4" height="198.4"/>
+  <rect class="st1" x="8.59" y="8.51" width="179.5" height="181.99"/>
+  <rect class="st0" x="8.59" y="8.51" width="179.5" height="71.65"/>
+  <rect class="st0" x="8.59" y="130.53" width="179.5" height="60.12"/>
+  <rect class="st0" x="8.59" y="80.38" width="179.5" height="49.95"/>
+  <rect class="st2" x="53.95" y="90.29" width="7.62" height="25.59"/>
+  <rect class="st2" x="66.14" y="90.29" width="7.62" height="25.59"/>
+  <rect class="st2" x="86.73" y="90.29" width="24.25" height="25.59"/>
+  <path class="st2" d="M41.37,115.88l-15.41-13.8,15.52-11.78"/>
+  <path class="st2" d="M33.74,115.88l-15.41-13.8,15.52-11.78"/>
+  <path class="st2" d="M122.58,90.29l15.41,13.8-15.52,11.78"/>
+  <path class="st2" d="M151.45,90.29l15.41,13.8-15.52,11.78"/>
+  <path class="st2" d="M159.07,90.29l15.41,13.8-15.52,11.78"/>
+</svg>
