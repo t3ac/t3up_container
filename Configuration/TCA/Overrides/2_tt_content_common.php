@@ -7,7 +7,7 @@ defined('TYPO3') or die();
     
     $frontendLanguageFilePrefix = 'LLL:EXT:frontend/Resources/Private/Language/locallang_ttc.xlf:';
     
-    $typeList = '1cols,2cols,3cols,4cols,accordion,tabs,slider';
+    $typeList = '1cols,2cols,3cols,4cols,accordion,tabs,slider,videocontainer';
     
     // Remove header field
     foreach (\TYPO3\CMS\Core\Utility\GeneralUtility::trimExplode(',', $typeList, true) as $type) {
@@ -20,7 +20,7 @@ defined('TYPO3') or die();
     }
     // Add headers palette and container options (pi_flexform)
     \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
-        'tt_content','--palette--;;headers,--div--;LLL:EXT:t3up_container/Resources/Private/Language/locallang_backend.xlf:options,pi_flexform;Flexformwerte','1cols,2cols,3cols,4cols,accordion,tabs,slider','after:tx_container_parent');
+        'tt_content','--palette--;;headers,--div--;LLL:EXT:t3up_container/Resources/Private/Language/locallang_backend.xlf:options,pi_flexform;Flexformwerte','1cols,2cols,3cols,4cols,accordion,tabs,slider,videocontainer','after:tx_container_parent');
     
     \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
         'tt_content','--palette--;LLL:EXT:t3up/Resources/Private/Language/locallang_backend.xlf:animation_class;animation_fields', 'accordion,tabs', 'after:layout');
