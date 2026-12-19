@@ -44,82 +44,116 @@ lib.containerContentElement {
 tt_content.1cols < lib.containerContentElement
 tt_content.1cols {
   templateName = 1Cols
-  dataProcessing {
-    101 = B13\Container\DataProcessing\ContainerProcessor
-    101 {
-      colPos = 101
-      as = childrenCenter
+  	dataProcessing {
+		101 = B13\Container\DataProcessing\ContainerProcessor
+		101 {
+			colPos = 101
+			as = childrenCenter
+		}
+        111 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+        111 {
+            references {
+                table = tt_content
+                fieldName = bgimage
+            }
+            as = backgroundFiles
+        }
     }
-  }
 }
+
 
 ## 2 Columns
 tt_content.2cols < lib.containerContentElement
 tt_content.2cols {
   templateName = 2Cols
   dataProcessing {
-    101 = B13\Container\DataProcessing\ContainerProcessor
-    101 {
-      colPos = 101
-      as = childrenLeft
+    		101 = B13\Container\DataProcessing\ContainerProcessor
+    		101 {
+      		colPos = 101
+      		as = childrenLeft
+    		}
+    		102 = B13\Container\DataProcessing\ContainerProcessor
+    		102 {
+     		colPos = 102
+     		as = childrenRight
+    		}
+        111 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+        111 {
+            references {
+                table = tt_content
+                fieldName = bgimage
+            }
+            as = backgroundFiles
+        }
     }
-    102 = B13\Container\DataProcessing\ContainerProcessor
-    102 {
-     colPos = 102
-     as = childrenRight
-    }
-  }
 }
+
 
 ## 3 Columns
 tt_content.3cols < lib.containerContentElement
 tt_content.3cols {
-  templateName = 3Cols
-  dataProcessing {
-    101 = B13\Container\DataProcessing\ContainerProcessor
-    101 {
-      colPos = 101
-      as = childrenLeft
+  	templateName = 3Cols
+  	dataProcessing {
+    		101 = B13\Container\DataProcessing\ContainerProcessor
+    		101 {
+      		colPos = 101
+      		as = childrenLeft
+    		}
+    		102 = B13\Container\DataProcessing\ContainerProcessor
+    		102 {
+     		colPos = 102
+     		as = childrenCenter
+    		}
+    		103 = B13\Container\DataProcessing\ContainerProcessor
+    		103 {
+     		colPos = 103
+     		as = childrenRight
+    		}
+        111 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+        111 {
+            references {
+                table = tt_content
+                fieldName = bgimage
+            }
+            as = backgroundFiles
+        }
     }
-    102 = B13\Container\DataProcessing\ContainerProcessor
-    102 {
-     colPos = 102
-     as = childrenCenter
-    }
-    103 = B13\Container\DataProcessing\ContainerProcessor
-    103 {
-     colPos = 103
-     as = childrenRight
-    }
-  }
 }
 
 ## 4 Columns
 tt_content.4cols < lib.containerContentElement
 tt_content.4cols {
-  templateName = 4Cols
-  dataProcessing {
-    101 = B13\Container\DataProcessing\ContainerProcessor
-    101 {
-      colPos = 101
-      as = childrenLeft
+  	templateName = 4Cols
+  	dataProcessing {
+    		101 = B13\Container\DataProcessing\ContainerProcessor
+    		101 {
+      		colPos = 101
+      		as = childrenLeft
+    		}
+    		102 = B13\Container\DataProcessing\ContainerProcessor
+    		102 {
+     		colPos = 102
+     		as = childrenCenterLeft
+    		}
+    		103 = B13\Container\DataProcessing\ContainerProcessor
+    		103 {
+     		colPos = 103
+     		as = childrenCenterRight
+    		}
+    		104 = B13\Container\DataProcessing\ContainerProcessor
+    		104 {
+     		colPos = 104
+     		as = childrenRight
+    		}
+        111 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+        111 {
+            references {
+                table = tt_content
+                fieldName = bgimage
+            }
+            as = backgroundFiles
+        }
     }
-    102 = B13\Container\DataProcessing\ContainerProcessor
-    102 {
-     colPos = 102
-     as = childrenCenterLeft
-    }
-    103 = B13\Container\DataProcessing\ContainerProcessor
-    103 {
-     colPos = 103
-     as = childrenCenterRight
-    }
-    104 = B13\Container\DataProcessing\ContainerProcessor
-    104 {
-     colPos = 104
-     as = childrenRight
-    }
-  } 
 }
 
 ## Tabulatoren
@@ -160,3 +194,27 @@ tt_content.slider {
     }
   }
 }
+
+## Videocontainer 
+tt_content.videocontainer < lib.containerContentElement
+tt_content.videocontainer {
+	templateName = Videocontainer
+  	dataProcessing {
+		101 = B13\Container\DataProcessing\ContainerProcessor
+		101 {
+			colPos = 101
+		as = childrenCenter
+		}
+
+        999 >
+        999 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+        999 {
+            references {
+                table = tt_content
+                fieldName = bgvideo
+            }
+            as = backgroundFiles
+        }
+    }
+}
+
